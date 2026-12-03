@@ -38,14 +38,14 @@ except Exception as e:
 col1, col2 = st.columns(2)
 
 with col1:
-    st.subheader("📚 Rendimiento Académico")
+    st.subheader("Rendimiento Académico")
     aprobadas_1 = st.number_input("Materias aprobadas - 1er semestre", 0, 20, 5)
     aprobadas_2 = st.number_input("Materias aprobadas - 2do semestre", 0, 20, 5)
     nota_1 = st.number_input("Nota promedio - 1er semestre (0-20)", 0.0, 20.0, 12.0, step=0.5)
     nota_2 = st.number_input("Nota promedio - 2do semestre (0-20)", 0.0, 20.0, 12.0, step=0.5)
 
 with col2:
-    st.subheader("🏦 Situación Financiera y Personal")
+    st.subheader("Situación Financiera y Personal")
     matricula = st.selectbox("Matrícula al día", ["Sí", "No"])
     deuda = st.selectbox("Tiene deudas con la universidad", ["No", "Sí"])
     beca = st.selectbox("Es becario", ["No", "Sí"])
